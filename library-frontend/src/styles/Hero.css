@@ -1,0 +1,78 @@
+.hero {
+    min-height: 90vh;
+    display: flex;
+    align-items: center;
+    padding: 80px;
+    background-image: url("../assets/logo.png");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    position: relative;
+    padding-left: 120px;
+}
+
+body {
+    overflow-x: hidden;
+}
+
+.hero-left {
+    max-width: 550px;
+    z-index: 2;
+}
+
+.hero-left h1 {
+    font-size: 64px;
+    line-height: 1.1;
+    font-weight: 700;
+    color: #0f172a;
+    margin-bottom: 20px;
+}
+
+.hero-btn {
+    display: flex;
+    gap: 20px;
+}
+
+.start-btn {
+    background: #1d4ed8;
+    color: white;
+    border: 1px solid #1d4ed8;
+    padding: 14px 30px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.start-btn:hover {
+    background-color: white;
+    color: #1d4ed8;
+    transform: translateY(-2px);
+    box-shadow: 0 10px 20px rgba(29, 78, 216, 0.2);
+}
+
+.register-btn {
+    background: white;
+    color: #2563eb;
+    border: 1px solid #2563eb;
+    padding: 14px 30px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.register-btn:hover {
+    background-color: #2563eb;
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: 0 10px 20px rgba(37, 99, 235, 0.2);
+}
+
+.hero-right {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
